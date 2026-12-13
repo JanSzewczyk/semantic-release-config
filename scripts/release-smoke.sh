@@ -12,7 +12,7 @@ npm run build
 npm pack --silent --pack-destination "$work" >/dev/null
 semantic_release=$(node -p 'require("./package.json").devDependencies["semantic-release"]')
 
-git init -q --bare "$work/origin.git"
+git init -q --bare -b main "$work/origin.git"
 git init -q -b main "$work/consumer"
 cd "$work/consumer"
 git config user.name smoke
