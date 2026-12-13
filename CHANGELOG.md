@@ -3,6 +3,56 @@
 All notable changes to this project will be documented in this file. See
 [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.0.0](https://github.com/JanSzewczyk/semantic-release-config/compare/v2.3.7...v3.0.0) (2026-12-13)
+
+### ⚠ BREAKING CHANGES
+
+* **deps:** requires Node.js >=26.13 and semantic-release >=26.
+
+### Bug Fixes
+
+* integrate knip for dead code detection ([d1f7bf5](https://github.com/JanSzewczyk/semantic-release-config/commit/d1f7bf5a395b649ca65e2600d8f80ff760c7f77d))
+
+### Miscellaneous Chores
+
+* **deps:** bump eslint to 10.8.1 ([2f6ab10](https://github.com/JanSzewczyk/semantic-release-config/commit/2f6ab109caf7c8c3bc960bf6c93711d3ed1265db))
+* **deps:** bump prettier to 3.9.6 ([d985b56](https://github.com/JanSzewczyk/semantic-release-config/commit/d985b56a8ad0bf76e449c6cd34168ede2b3c544c))
+* **deps:** bump semantic-release to 25.0.9 ([c4b8afe](https://github.com/JanSzewczyk/semantic-release-config/commit/c4b8afe8546a483c3fcae53ed0eb35e60f58b08f))
+* **deps:** extend known-unfixable GHSA allowlist in pr-check ([10aaa8a](https://github.com/JanSzewczyk/semantic-release-config/commit/10aaa8a119e258370e86c9ee5af21e665f779bba))
+* **deps:** resolve security audit findings ([ab897e8](https://github.com/JanSzewczyk/semantic-release-config/commit/ab897e8705f1c4b9664a966d190052b31f28d3e5))
+* **deps:** resolve security audit findings ([03ec76f](https://github.com/JanSzewczyk/semantic-release-config/commit/03ec76f384f9b4c75583c7eaea2f75b7db8b069c))
+* **deps:** resolve security audit findings ([c0162d4](https://github.com/JanSzewczyk/semantic-release-config/commit/c0162d4c3142d47637a46875d0146ba574c16958))
+* **deps:** resolve security audit findings ([3676657](https://github.com/JanSzewczyk/semantic-release-config/commit/36766574eac83d892ff0af3cb0297e50518c1fef))
+* **deps:** update conventional-changelog-conventionalcommits to 10.3.0 ([caf8050](https://github.com/JanSzewczyk/semantic-release-config/commit/caf80501a0f4b8b8aa5b107876fbccd765a252e8))
+* **deps:** update conventional-changelog-conventionalcommits to 10.x and migrate hidden flag ([6d7f491](https://github.com/JanSzewczyk/semantic-release-config/commit/6d7f49195a125946e5234afd7a2e221b806cfa09))
+* **deps:** update eslint and @szum-tech/eslint-config ([3a4ab5e](https://github.com/JanSzewczyk/semantic-release-config/commit/3a4ab5ea2623b5b8d5507b93db63d34da705aa23))
+* **deps:** update eslint and prettier ([f110794](https://github.com/JanSzewczyk/semantic-release-config/commit/f1107944e6ccb4450d6097d22eeb2ba4f19cc0ec))
+* **deps:** update prettier to 3.9.5 ([ee81e19](https://github.com/JanSzewczyk/semantic-release-config/commit/ee81e19a9529170449c8269dd6e407ebf60f4653))
+* **deps:** update semantic-release ecosystem patch versions ([0c48569](https://github.com/JanSzewczyk/semantic-release-config/commit/0c4856982f7e5f4e5f44c84852fbebc3449fd41a))
+* **deps:** update semantic-release plugins and conventional-changelog preset ([01a1725](https://github.com/JanSzewczyk/semantic-release-config/commit/01a17258ac4b4560f6910163e3585cd9c8c4fcef))
+* **deps:** update typescript to 6.0.3 ([f0aeab1](https://github.com/JanSzewczyk/semantic-release-config/commit/f0aeab157411dfa6d64e905b34a4f76913f6de30))
+* **deps:** update typescript to 7.0.2 ([ae5ba3e](https://github.com/JanSzewczyk/semantic-release-config/commit/ae5ba3eb665d59f82b566f49affe4be278ded251))
+* migrate linting and formatting from eslint/prettier to biome ([ed02c3c](https://github.com/JanSzewczyk/semantic-release-config/commit/ed02c3c28c691569b97075dd81bdfca3c902afae))
+
+### Build System
+
+* **deps-dev:** update biome to 2.6.11 and knip to 6.56.0 ([1558b2c](https://github.com/JanSzewczyk/semantic-release-config/commit/1558b2c9dd272817581fc0568fe4b757193cda5a))
+* **deps-dev:** update tsup to 9.0.0 ([f52cf95](https://github.com/JanSzewczyk/semantic-release-config/commit/f52cf95586801c127185302819faf378d4692433))
+* **deps:** bump the github-dependencies group with 3 updates ([92461ac](https://github.com/JanSzewczyk/semantic-release-config/commit/92461ac2f70544dd2897124b168af582a113000d))
+* **deps:** bump the project-dependencies group across 1 directory with 2 updates ([d124e8d](https://github.com/JanSzewczyk/semantic-release-config/commit/d124e8d52a3375d02e42a030cf0a4fa630f2926c))
+* **deps:** bump the project-dependencies group across 1 directory with 8 updates ([d8c69ec](https://github.com/JanSzewczyk/semantic-release-config/commit/d8c69ec067180d254418b26c1fd76a4605965c90))
+* **deps:** update semantic-release to 26 and its plugins ([9e6621d](https://github.com/JanSzewczyk/semantic-release-config/commit/9e6621d698609c823516395b3d166154ad1dd607))
+
+### Continuous Integration
+
+* add release smoke test to PR checks ([a7f7916](https://github.com/JanSzewczyk/semantic-release-config/commit/a7f791604d701c19d2149e6b302d42371725e4be))
+* **deps:** allow known-unfixable GHSAs bundled inside npm CLI ([ee3b4b9](https://github.com/JanSzewczyk/semantic-release-config/commit/ee3b4b9365fe610839e8544bb59770a3a8613c25))
+* **deps:** fix allow-ghsas input format to comma-separated list ([459abb3](https://github.com/JanSzewczyk/semantic-release-config/commit/459abb34f0840ed5f4f6520daa623f830d3d7558))
+* **deps:** fix prettier formatting in pr-check workflow ([22ff151](https://github.com/JanSzewczyk/semantic-release-config/commit/22ff1511986ba07a4b4c172b7d05cf577290e749))
+* remove GHSA allowlist from dependency-review ([3e114ca](https://github.com/JanSzewczyk/semantic-release-config/commit/3e114ca2b7c1c2ee77c81e4c07207f8cd4d7d498))
+* run biome check in pr-check workflow instead of eslint and prettier ([9c51237](https://github.com/JanSzewczyk/semantic-release-config/commit/9c51237cc61c0cfb5d980746a8c087140605f75f))
+* set the default branch of the smoke test remote ([591d907](https://github.com/JanSzewczyk/semantic-release-config/commit/591d9075789aeb3b61fc910790525c32187e50e5))
+
 ## [2.3.7](https://github.com/JanSzewczyk/semantic-release-config/compare/v2.3.6...v2.3.7) (2026-01-18)
 
 ### Bug Fixes
