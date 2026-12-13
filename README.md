@@ -52,6 +52,7 @@
       * [Configuration Builder](#configuration-builder)
   * [💻 Environment Variables Configuration](#-environment-variables-configuration)
   * [🚀 Minimal GitHub Release workflow](#-minimal-github-release-workflow)
+  * [🔒 Known Security Advisories](#-known-security-advisories)
   * [🛠️ Developer Info](#-developer-info)
     * [Dependencies](#dependencies)
   * [📓 Changelog](#-changelog)
@@ -266,6 +267,18 @@ jobs:
 
 > [!TIP]
 > See also [publish.yml](https://github.com/JanSzewczyk/semantic-release-config/blob/main/.github/workflows/publish.yml) file.
+
+## 🔒 Known Security Advisories
+
+`npm audit` reports advisories in `tar`, `glob` and `minimatch` bundled inside the `npm` CLI, which `semantic-release`
+and `@semantic-release/npm` depend on. As of December 2026:
+
+- The latest `npm` release (12.2.3) still bundles affected versions, so updating dependencies does not remove them.
+- npm `overrides` do not apply to bundled dependencies.
+- `npm audit fix --force` downgrades `semantic-release` and `@semantic-release/npm` to older major versions.
+
+The advisories mostly concern extracting or parsing untrusted archives. `@semantic-release/npm` runs `npm` to version,
+pack and publish your own package.
 
 ## 🛠️ Developer Info
 
