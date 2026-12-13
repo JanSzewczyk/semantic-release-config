@@ -50,6 +50,24 @@ jobs:
       - name: Knip Check ✂️
         run: npm run knip:ci
 
+  release-smoke:
+    name: Release Smoke Test 🚀
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout code 📚
+        uses: actions/checkout@v7
+      - name: Set up Node 🟢
+        uses: actions/setup-node@v7
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: "npm"
+      - name: Install packages ⚙️
+        run: npm ci
+      - name: Release dry run 🚀
+        run: bash scripts/release-smoke.sh
+
   dependency-review:
     name: Dependency Review 👀
     runs-on: ubuntu-latest
