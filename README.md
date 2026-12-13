@@ -45,6 +45,7 @@
   * [📚 Features](#-features)
   * [📖 Table of Contents](#-table-of-contents)
   * [🎯 Getting Started](#-getting-started)
+    * [📋 Requirements](#-requirements)
     * [⚙️ Installation](#-installation)
     * [Configuration](#configuration)
       * [Predefined configs](#predefined-configs)
@@ -58,6 +59,11 @@
 <!-- TOC -->
 
 ## 🎯 Getting Started
+
+### 📋 Requirements
+
+- Node.js >= 26.13
+- semantic-release >= 26
 
 ### ⚙️ Installation
 
@@ -233,7 +239,7 @@ on:
     branches: [main]
 
 env:
-  NODE_VERSION: 22.x
+  NODE_VERSION: 26.x
 
 jobs:
   publish:
