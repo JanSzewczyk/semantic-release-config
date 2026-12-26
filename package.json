@@ -71,7 +71,7 @@
     "knip": "^6.56.0",
     "semantic-release": "^26.0.2",
     "tsdown": "0.23.12",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "peerDependencies": {
     "semantic-release": ">=26"
